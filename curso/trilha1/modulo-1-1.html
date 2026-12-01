@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="fable51">
@@ -41,7 +42,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -180,15 +181,15 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
 
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(146, 64, 14, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(146, 64, 14, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(146, 64, 14, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(146, 64, 14, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(146, 64, 14, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(146, 64, 14, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
 
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-500\/20 { background-color: rgba(185, 28, 28, 0.12); }
@@ -200,15 +201,15 @@
     html:not(.dark) .hover\:bg-red-500\/10:hover { background-color: rgba(185, 28, 28, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-red-400 { color: #b91c1c; }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-    html:not(.dark) .text-amber-700 { color: #92400e; }
+    html:not(.dark) .text-amber-700 { color: #6C67BD; }
 
     /* Dark mode - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -237,10 +238,10 @@
     .ARCKHÉ-appearance-label { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9ca3af; margin-bottom: .35rem; }
     .ARCKHÉ-appearance-row { display: flex; flex-wrap: wrap; gap: .35rem; }
     .ARCKHÉ-chip { font-size: .8rem; padding: .3rem .65rem; border-radius: .5rem; border: 1px solid #374151; background: rgba(31,41,55,.6); color: #e5e7eb; cursor: pointer; }
-    .ARCKHÉ-chip:hover { border-color: #FACC15; }
-    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #FACC15; color: #FACC15; }
+    .ARCKHÉ-chip:hover { border-color: #6C67BD; }
+    .ARCKHÉ-chip[aria-pressed="true"], .ARCKHÉ-chip.is-active { background: rgba(250,204,21,.15); border-color: #6C67BD; color: #6C67BD; }
     html:not(.dark) .ARCKHÉ-chip { background: #f3f4f6; color: #111827; border-color: #d1d5db; }
-    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #a16207; color: #a16207; }
+    html:not(.dark) .ARCKHÉ-chip[aria-pressed="true"], html:not(.dark) .ARCKHÉ-chip.is-active { background: rgba(161,98,7,.1); border-color: #6C67BD; color: #6C67BD; }
     /* Code box */
     .codebox pre { white-space: pre-wrap; word-break: break-word; }
     
@@ -391,7 +392,7 @@
     <pattern id="s1-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#10b981" opacity="0.14"/></pattern>
   </defs><rect width="800" height="340" fill="url(#s1-grid)"/><g ><rect x="100" y="40" width="600" height="52" rx="12" fill="#0e1b26" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="63" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="700">Sua mensagem</text>
-        <text x="400" y="81" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">o que você digita</text></g><g ><rect x="140" y="110" width="520" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="1.6" opacity="0.95"/>
+        <text x="400" y="81" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">o que você digita</text></g><g ><rect x="140" y="110" width="520" height="52" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="133" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="14" font-weight="700">Prompt de sistema</text>
         <text x="400" y="151" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="10" font-weight="400">instruções, regras, formato</text></g><g ><rect x="180" y="180" width="440" height="52" rx="12" fill="#0e1b26" stroke="#10b981" stroke-width="1.6" opacity="0.95"/>
         <text x="400" y="203" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="700">Definições de ferramentas</text>
@@ -474,9 +475,9 @@
   </defs><rect width="800" height="300" fill="url(#s2-grid)"/>
       <rect x="40" y="30" width="330" height="240" rx="16" fill="#064e3b" stroke="#10b981" stroke-width="2" opacity="0.95"/>
       <text x="205" y="62" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="15" font-weight="800">Oficial (Anthropic)</text>
-      <g class="wf-a"><circle cx="66" cy="96" r="4" fill="#34d399"/><text x="80" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Publicado e datado</text></g><g class="wf-a"><circle cx="66" cy="130" r="4" fill="#34d399"/><text x="80" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Prompt central</text></g><g class="wf-a"><circle cx="66" cy="164" r="4" fill="#34d399"/><text x="80" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Vale p/ web e mobile</text></g><g class="wf-a"><circle cx="66" cy="198" r="4" fill="#34d399"/><text x="80" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nêo vale p/ API</text></g><rect x="430" y="30" width="330" height="240" rx="16" fill="#0e1b26" stroke="#38bdf8" stroke-width="2" opacity="0.95"/>
-      <text x="595" y="62" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="15" font-weight="800">Capturado (terceiros)</text>
-      <g class="wf-a"><circle cx="456" cy="96" r="4" fill="#38bdf8"/><text x="470" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">275.723 caracteres</text></g><g class="wf-a"><circle cx="456" cy="130" r="4" fill="#38bdf8"/><text x="470" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Central + memória + busca</text></g><g class="wf-a"><circle cx="456" cy="164" r="4" fill="#38bdf8"/><text x="470" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Artefatos + roteamento</text></g><g class="wf-a"><circle cx="456" cy="198" r="4" fill="#38bdf8"/><text x="470" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">46 ferramentas</text></g><g class="wf-a"><circle cx="456" cy="232" r="4" fill="#38bdf8"/><text x="470" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nêo autenticado</text></g>
+      <g class="wf-a"><circle cx="66" cy="96" r="4" fill="#34d399"/><text x="80" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Publicado e datado</text></g><g class="wf-a"><circle cx="66" cy="130" r="4" fill="#34d399"/><text x="80" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Prompt central</text></g><g class="wf-a"><circle cx="66" cy="164" r="4" fill="#34d399"/><text x="80" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Vale p/ web e mobile</text></g><g class="wf-a"><circle cx="66" cy="198" r="4" fill="#34d399"/><text x="80" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nêo vale p/ API</text></g><rect x="430" y="30" width="330" height="240" rx="16" fill="#0e1b26" stroke="#697B93" stroke-width="2" opacity="0.95"/>
+      <text x="595" y="62" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="15" font-weight="800">Capturado (terceiros)</text>
+      <g class="wf-a"><circle cx="456" cy="96" r="4" fill="#697B93"/><text x="470" y="100" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">275.723 caracteres</text></g><g class="wf-a"><circle cx="456" cy="130" r="4" fill="#697B93"/><text x="470" y="134" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Central + memória + busca</text></g><g class="wf-a"><circle cx="456" cy="164" r="4" fill="#697B93"/><text x="470" y="168" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Artefatos + roteamento</text></g><g class="wf-a"><circle cx="456" cy="198" r="4" fill="#697B93"/><text x="470" y="202" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">46 ferramentas</text></g><g class="wf-a"><circle cx="456" cy="232" r="4" fill="#697B93"/><text x="470" y="236" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="12">Nêo autenticado</text></g>
       <line x1="385" y1="138" x2="415" y2="138" stroke="#9ca3af" stroke-width="1.5"/><line x1="385" y1="146" x2="415" y2="146" stroke="#9ca3af" stroke-width="1.5"/>
       <text x="400" y="166" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="9.5">o central está dentro do capturado</text></svg>
         <figcaption class="text-xs text-neutral-400 mt-3 px-1"><strong class="text-emerald-400">O que olhar:</strong> A coluna da direita contém a da esquerda. O que sobra é a camada de produto que este curso estuda, sempre com a etiqueta "nêo autenticado".</figcaption>
@@ -582,8 +583,8 @@
     <filter id="s4-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <pattern id="s4-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#10b981" opacity="0.14"/></pattern>
   </defs><rect width="800" height="340" fill="url(#s4-grid)"/>
-      <circle cx="220" cy="170" r="110" fill="none" stroke="#1f2937" stroke-width="34"/><circle cx="220" cy="170" r="110" fill="none" stroke="#10b981" stroke-width="34" stroke-dasharray="264.84134688665733 426.30903690309714" stroke-dashoffset="0" transform="rotate(-90 220 170)" opacity="0.95"/><circle cx="220" cy="170" r="110" fill="none" stroke="#38bdf8" stroke-width="34" stroke-dasharray="255.30718102466514 435.8432027650894" stroke-dashoffset="-264.84134688665733" transform="rotate(-90 220 170)" opacity="0.95"/><circle cx="220" cy="170" r="110" fill="none" stroke="#9ca3af" stroke-width="34" stroke-dasharray="171.00185587843205 520.1485279113225" stroke-dashoffset="-520.1485279113225" transform="rotate(-90 220 170)" opacity="0.5"/>
-      <text x="220" y="166" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="30" font-weight="800">75%</text><text x="220" y="192" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-weight="400">memória + schemas</text><rect x="420" y="86" width="16" height="16" rx="4" fill="#34d399"/><text x="446" y="99" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Memória: +8.639</text><text x="446" y="117" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">como lembrar, o que guardar, o que nunca guardar</text><rect x="420" y="146" width="16" height="16" rx="4" fill="#38bdf8"/><text x="446" y="159" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Schemas de ferramentas: +8.328</text><text x="446" y="177" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">como chamar, validar entradas, apresentar resultados</text><rect x="420" y="206" width="16" height="16" rx="4" fill="#9ca3af"/><text x="446" y="219" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Todo o resto: +5.578</text><text x="446" y="237" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">tom, busca, artefatos, roteamento</text></svg>
+      <circle cx="220" cy="170" r="110" fill="none" stroke="#1f2937" stroke-width="34"/><circle cx="220" cy="170" r="110" fill="none" stroke="#10b981" stroke-width="34" stroke-dasharray="264.84134688665733 426.30903690309714" stroke-dashoffset="0" transform="rotate(-90 220 170)" opacity="0.95"/><circle cx="220" cy="170" r="110" fill="none" stroke="#697B93" stroke-width="34" stroke-dasharray="255.30718102466514 435.8432027650894" stroke-dashoffset="-264.84134688665733" transform="rotate(-90 220 170)" opacity="0.95"/><circle cx="220" cy="170" r="110" fill="none" stroke="#9ca3af" stroke-width="34" stroke-dasharray="171.00185587843205 520.1485279113225" stroke-dashoffset="-520.1485279113225" transform="rotate(-90 220 170)" opacity="0.5"/>
+      <text x="220" y="166" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="30" font-weight="800">75%</text><text x="220" y="192" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" font-weight="400">memória + schemas</text><rect x="420" y="86" width="16" height="16" rx="4" fill="#34d399"/><text x="446" y="99" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Memória: +8.639</text><text x="446" y="117" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">como lembrar, o que guardar, o que nunca guardar</text><rect x="420" y="146" width="16" height="16" rx="4" fill="#697B93"/><text x="446" y="159" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Schemas de ferramentas: +8.328</text><text x="446" y="177" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">como chamar, validar entradas, apresentar resultados</text><rect x="420" y="206" width="16" height="16" rx="4" fill="#9ca3af"/><text x="446" y="219" fill="#e5e7eb" font-family="Inter,sans-serif" font-size="14" font-weight="700">Todo o resto: +5.578</text><text x="446" y="237" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">tom, busca, artefatos, roteamento</text></svg>
         <figcaption class="text-xs text-neutral-400 mt-3 px-1"><strong class="text-emerald-400">O que olhar:</strong> Três quartos do que foi adicionado tem funçêo concreta: fazer o modelo lembrar e usar ferramentas. Nêo é texto de personalidade.</figcaption>
       </figure>
       
