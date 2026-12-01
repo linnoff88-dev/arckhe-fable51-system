@@ -132,7 +132,7 @@ Teste de saída: plano de 1 página: "minhas tarefas, qual modelo, qual effort, 
 ## 3. Estrutura sugerida do produto
 
 ```
-fable51-system/
+arckhe-fable51-system/
   doc/                       (fontes, já existe)
   curso/
     index.html               landing + 3 trilhas
