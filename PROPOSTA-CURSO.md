@@ -151,4 +151,4 @@ arckhe-fable51-system/
 
 - **Disponibilidade:** o aluno pode nêo ver as 13 ferramentas visuais no plano dele. O módulo 2.3 precisa dizer "se nêo aparecer, registre isso; é dado, nêo falha".
 - **Números de custo** vêm de rodadas da Anthropic com Fable 5 (nêo 5.1). Dizer isso. Cache a $0,25 é novidade 5.1.
-- **Formato do curso:** as skills `formato-curso-v5` (público 40+ leigo, ARCKHÉ.PRO) e `formato-curso-v2` (dark âmbar + camada de aprendizagem) só rodam por invocaçêo direta. Precisa escolher antes de construir.
+- **Formato do curso:** as skills `formato-curso-v5` (público 40+ leigo, ARCKHÉ AI) e `formato-curso-v2` (dark âmbar + camada de aprendizagem) só rodam por invocaçêo direta. Precisa escolher antes de construir.
