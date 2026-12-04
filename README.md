@@ -22,7 +22,7 @@ O material que embasa o curso vive num repositório separado, para ser usado sem
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-fable51-system/cursos/256-fable-5-1-na-pratica-o-que-mudou-como-usar-como-gastar-menos/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-fable51-system/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-fable51-system/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-fable51-system/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-fable51-system/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-fable51-system/)
 <!-- /arckhe-backlink:v1 -->
